@@ -24,6 +24,7 @@ My Leetcode solutions in C++ for DSA and placement preparation
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Enumeration
 |  |
 | ------- |
@@ -46,6 +47,7 @@ My Leetcode solutions in C++ for DSA and placement preparation
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -169,6 +171,7 @@ My Leetcode solutions in C++ for DSA and placement preparation
 | [0435-non-overlapping-intervals](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/shagunjain8382-boop/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Divide and Conquer
 |  |
 | ------- |
